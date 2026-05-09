@@ -1,0 +1,20 @@
+
+node_modules/
+
+
+.env
+
+
+dist/
+build/
+
+
+*.log
+
+
+.vscode/
+.idea/
+
+git push -u origin main
+.DS_Store
+Thumbs.db
